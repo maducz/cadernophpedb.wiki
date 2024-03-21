@@ -22,7 +22,7 @@ Com a sua pasta nova aberta no Workspace e o arquivo "index.php" criado e aberto
 
 * Inserir a tag PHP
 
-Dentro do seu "novo arquivo" e com o HTML:5 criado, você vai até a tag "<body>" e escrever "<?php".
+Dentro do seu "novo arquivo" e com o HTML:5 criado, você vai até a tag "< body >" e escrever "<?php".
 
 * Inserir comando ECHO
 
