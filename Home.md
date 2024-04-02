@@ -28,3 +28,59 @@ Dentro do seu "novo arquivo" e com o HTML:5 criado, você vai até a tag "< body
 
 Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, escrever o que você quiser e fechar aspas.
 
+#Tutorial 2: Como criar uma conexão entre o banco de dados mysql e uma página php
+
+Claro, vou simplificar o passo a passo para criar uma conexão entre um banco de dados MySQL e uma página PHP:
+
+**Tutorial 1: Estabelecendo a Conexão**
+
+1. **Inserindo comando para mostrar mensagem:**
+   No começo do arquivo PHP, escreva `echo "Conectando ao banco de dados...<br>";`. Isso vai exibir uma mensagem na página.
+
+2. **Definindo as informações de conexão:**
+   Logo abaixo, declare as informações do seu banco de dados, como o nome do servidor, nome de usuário, senha e nome do banco de dados. Por exemplo: 
+   ```php
+   $servidor = "localhost";
+   $usuario = "nome_do_usuario";
+   $senha = "senha_do_usuario";
+   $nomedb = "nome_do_banco_de_dados";
+   ```
+
+3. **Estabelecendo a conexão:**
+   Em seguida, use essas informações para se conectar ao banco de dados. Isso é feito assim:
+   ```php
+   $conn = new mysqli($servidor, $usuario, $senha, $nomedb);
+   if ($conn->connect_error) {
+       die("Conexão falhou: " . $conn->connect_error);
+   }
+   echo "Conectado ao banco de dados<br>";
+   ```
+
+4. **Movendo a pasta para o lugar correto:**
+   Certifique-se de que a pasta do seu projeto está na pasta chamada "htdocs" do seu servidor local. Você pode acessar seu projeto via "https://localhost/nome_da_sua_pasta".
+
+**Tutorial 3: Executando uma Consulta SQL**
+
+1. **Iniciando a conexão:**
+   Comece novamente iniciando a conexão com o banco de dados.
+
+2. **Escrevendo e executando uma consulta SQL:**
+   Logo abaixo, escreva uma consulta SQL para buscar dados do banco de dados, por exemplo:
+   ```php
+   $sql = "SELECT * FROM agenda";
+   $result = $conn->query($sql);
+
+   if ($result->num_rows > 0) {
+       while ($row = $result->fetch_assoc()) {
+           echo "ID: " . $row["id"] . " - Nome: " . $row["nome"] . " " . $row["sobrenome"] . "<br>";
+       }
+   } else {
+       echo "0 resultados";
+   }
+   $conn->close();
+   ```
+
+3. **Testando no localhost:**
+   Depois de salvar as mudanças, abra o navegador e acesse "https://localhost/nome_da_sua_pasta" para ver os resultados da consulta SQL sendo exibidos na página.
+
+Certifique-se de substituir "nome_do_usuario", "senha_do_usuario", "nome_do_banco_de_dados" e "nome_da_sua_pasta" pelos valores corretos do seu banco de dados e projeto.
