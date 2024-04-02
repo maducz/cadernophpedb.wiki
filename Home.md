@@ -28,11 +28,11 @@ Dentro do seu "novo arquivo" e com o HTML:5 criado, você vai até a tag "< body
 
 Abaixo da tag "<?php" você escreve o comando "echo" vai abrir aspas, escrever o que você quiser e fechar aspas.
 
-#Tutorial 2: Como criar uma conexão entre o banco de dados mysql e uma página php
+##Tutorial 2: Como criar uma conexão entre o banco de dados mysql e uma página php
 
 Claro, vou simplificar o passo a passo para criar uma conexão entre um banco de dados MySQL e uma página PHP:
 
-**Tutorial 1: Estabelecendo a Conexão**
+**Estabelecendo a Conexão**
 
 1. **Inserindo comando para mostrar mensagem:**
    No começo do arquivo PHP, escreva `echo "Conectando ao banco de dados...<br>";`. Isso vai exibir uma mensagem na página.
