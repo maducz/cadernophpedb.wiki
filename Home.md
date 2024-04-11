@@ -88,23 +88,25 @@ Certifique-se de substituir "nome_do_usuario", "senha_do_usuario", "nome_do_banc
 ## Tutorial 4: Atividade 12 - Revisão
 * Tópicos:
 * Passo 1
+
 É necessário usar o Xampp, caso não tenha baixado, baixe o instalador do site através desse site: https://www.apachefriends.org/pt_br/index.html
 
 Depois de instalado você acessa o Explorador de Arquivos do seu computador, entra no "Disco Local", acessa a pasta "xampp". Dentro da pasta "xampp" você procura o arquivo "xampp-control.exe". Com o xampp rodando você aperta "Star" nas opções Apache e MySQL.
 
 * Passo 2
+
 Acesse o site "http://localhost/", depois entre em "phpMyAdin" e na sua esquerda clique em "Novo". Em seguida, crie o banco de dados com o nome "escola2".
 
 * Passo 3
-Crie uma tabela com o nome "agenda" e com 3 colunas.
 
-Preencha os campos solicitados desse modo:
+Crie uma tabela com o nome "agenda" e com 3 colunas. E preencha os campos solicitados assim:
 ```
 ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20;
 Usando o PRIMARY, os números do ID não serão repetidos e usando o VARCHAR você consegue adicionar caracteres.
 ```
 
 * Passo 4
+
 Clique em SQL para inserir todos os dados na tabela. Há uma maneira mais prática de colocar os dados e é essa:
 ```
 INSERT INTO agenda (nome, telefone) 
@@ -114,7 +116,8 @@ VALUES ('Fulano','11970807090'),
 A vírgula serve para separar um dado de outro e o ponto vírgula para poder executar o código.
 ```
 * Passo 5
-Se quiser conferir se tudo está certo ou então consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
+
+Para consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
 ```
  SELECT * FROM `agenda`;
 ```
