@@ -84,3 +84,37 @@ Claro, vou simplificar o passo a passo para criar uma conexão entre um banco de
    Depois de salvar as mudanças, abra o navegador e acesse "https://localhost/nome_da_sua_pasta" para ver os resultados da consulta SQL sendo exibidos na página.
 
 Certifique-se de substituir "nome_do_usuario", "senha_do_usuario", "nome_do_banco_de_dados" e "nome_da_sua_pasta" pelos valores corretos do seu banco de dados e projeto.
+
+## Tutorial 4: Atividade 12 - Revisão
+* Tópicos:
+* Passo 1
+É necessário usar o Xampp, caso não tenha baixado, baixe o instalador do site através desse site: https://www.apachefriends.org/pt_br/index.html
+
+Depois de instalado você acessa o Explorador de Arquivos do seu computador, entra no "Disco Local", acessa a pasta "xampp". Dentro da pasta "xampp" você procura o arquivo "xampp-control.exe". Com o xampp rodando você aperta "Star" nas opções Apache e MySQL.
+
+* Passo 2
+Acesse o site "http://localhost/", depois entre em "phpMyAdin" e na sua esquerda clique em "Novo". Em seguida, crie o banco de dados com o nome "escola2".
+
+* Passo 3
+Crie uma tabela com o nome "agenda" e com 3 colunas.
+
+Preencha os campos solicitados desse modo:
+```
+ID INT AUTO_INCREMENT PRIMARY, Nome VARCHAR tamanho 50, Telefone VARCHAR tamanho 20;
+Usando o PRIMARY, os números do ID não serão repetidos e usando o VARCHAR você consegue adicionar caracteres.
+```
+
+* Passo 4
+Clique em SQL para inserir todos os dados na tabela. Há uma maneira mais prática de colocar os dados e é essa:
+```
+INSERT INTO agenda (nome, telefone) 
+VALUES ('Fulano','11970807090'),
+('Beltrano','11990009999'),
+('Ciclano', '11988281121');
+A vírgula serve para separar um dado de outro e o ponto vírgula para poder executar o código.
+```
+* Passo 5
+Se quiser conferir se tudo está certo ou então consultar todos os registros da tabela, é só ir em SQL e colocar esse código:
+```
+ SELECT * FROM `agenda`;
+```
